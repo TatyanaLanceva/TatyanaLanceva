@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+<title id="title">Tatyana Lanceva — Finance, Data Science, Technology</title>
+<desc id="desc">Graphite and muted plum background, rose linework and a TL monogram.</desc>
+<defs>
+  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c1a20"/><stop offset=".57" stop-color="#211e24"/><stop offset="1" stop-color="#352832"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#624665" stop-opacity=".23"/><stop offset="1" stop-color="#624665" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect width="1200" height="310" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="310" fill="url(#base)"/>
+  <ellipse cx="1045" cy="187" rx="430" ry="290" fill="url(#glow)"/>
+  <g fill="none" stroke="#B98A9C" stroke-width="1" stroke-opacity=".43">
+    <ellipse cx="1057" cy="161" rx="247" ry="158" transform="rotate(-29 1057 161)"/>
+    <ellipse cx="1057" cy="161" rx="319" ry="214" transform="rotate(-29 1057 161)"/>
+    <ellipse cx="1101" cy="139" rx="275" ry="198" transform="rotate(36 1101 139)"/>
+    <ellipse cx="1101" cy="139" rx="344" ry="246" transform="rotate(36 1101 139)"/>
+  </g>
+  <circle cx="1045" cy="153" r="53" fill="#211e24" stroke="#B98A9C" stroke-width="1.6"/>
+  <text x="1045" y="169" text-anchor="middle" font-family="Georgia,DejaVu Serif,serif" font-size="43" fill="#F6EEF2">TL</text>
+  <text x="60" y="42" font-family="Arial,DejaVu Sans,sans-serif" font-size="14" letter-spacing="3.4" fill="#D8C3CC">FINANCE / DATA SCIENCE / TECHNOLOGY</text>
+  <text x="57" y="116" font-family="Georgia,DejaVu Serif,serif" font-size="59" fill="#F6EEF2">Tatyana Lanceva</text>
+  <path d="M60 144H155" stroke="#B98A9C" stroke-width="3"/>
+  <g font-family="Georgia,DejaVu Serif,serif" font-size="23" fill="#F6EEF2">
+    <text x="60" y="190">Fixed Income &amp; Investment Research</text>
+    <text x="60" y="222">Financial Analytics &amp; Business Automation</text>
+  </g>
+  <text x="60" y="278" font-family="Arial,DejaVu Sans,sans-serif" font-size="14" letter-spacing="3.1" fill="#C995A7">OPEN TO RESEARCH &amp; COLLABORATION</text>
+</g>
+</svg>
