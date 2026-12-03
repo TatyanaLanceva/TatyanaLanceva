@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Tatyana Lanceva — Finance · Data Science · Technology" width="100%" />
+  <img src="assets/banner-graphite.svg" alt="Tatyana Lanceva — Finance · Data Science · Technology" width="100%" />
 </div>
 
-[Русский](#русский) · [English](#english)
+**[Русский](#русский) · [English](#english)** · [Email](mailto:lanceva.t@gmail.com)
+
+---
 
 ## Русский
 
 ### Обо мне
 
-Моя профессиональная деятельность связана с бухгалтерским учётом, финансами, инвестициями и управлением. Развиваюсь в области Data Science, анализа данных и применения современных технологий для решения практических бизнес-задач.
-
-Занимаюсь разработкой аналитических инструментов, автоматизацией финансовых процессов и исследованием возможностей применения искусственного интеллекта в профессиональной деятельности.
+Моя профессиональная деятельность связана с бухгалтерским учётом, финансами, инвестициями и управлением. Развиваю аналитические инструменты, применяю Data Science и искусственный интеллект для автоматизации финансовых процессов и решения практических бизнес-задач.
 
 Особое направление моих интересов — рынок облигаций, инвестиционная аналитика, исследование финансовых рынков, формирование и управление инвестиционными портфелями.
 
@@ -46,9 +46,7 @@
 
 ### About me
 
-My professional background is in accounting, finance, investments, and management. I am expanding my expertise in data science, data analytics, and the application of modern technologies to practical business challenges.
-
-My work focuses on developing analytical tools, automating financial processes, and exploring practical applications of artificial intelligence.
+My professional background is in accounting, finance, investments, and management. I develop analytical tools and explore applications of data science and artificial intelligence to automate financial processes and solve practical business problems.
 
 I am particularly interested in fixed-income markets, bond research, investment analytics, financial markets, portfolio construction, and portfolio management.
 
