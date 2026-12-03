@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Tatyana Lanceva — Finance, Data Science, Technology</title>
+  <desc id="desc">Plum and rose professional profile banner with abstract geometric lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#302338"/><stop offset="1" stop-color="#453047"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="360" rx="18"/></clipPath>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#E6C9D2" stroke-opacity=".07"/></pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect x="800" width="400" height="360" fill="url(#grid)"/>
+    <g fill="none" stroke="#B88091" stroke-width="1.1" opacity=".52">
+      <ellipse cx="1045" cy="172" rx="88" ry="69" transform="rotate(-34 1045 172)"/>
+      <ellipse cx="1045" cy="172" rx="116" ry="94" transform="rotate(-34 1045 172)"/>
+      <ellipse cx="1045" cy="172" rx="144" ry="119" transform="rotate(-34 1045 172)"/>
+      <ellipse cx="1045" cy="172" rx="172" ry="144" transform="rotate(-34 1045 172)"/>
+      <ellipse cx="1045" cy="172" rx="200" ry="169" transform="rotate(-34 1045 172)"/>
+      <ellipse cx="1045" cy="172" rx="228" ry="194" transform="rotate(-34 1045 172)"/>
+    </g>
+    <circle cx="1045" cy="172" r="61" fill="#302338" stroke="#E6C9D2" stroke-opacity=".85"/>
+    <circle cx="1045" cy="172" r="51" fill="none" stroke="#B88091" stroke-opacity=".7"/>
+    <text x="1045" y="188" text-anchor="middle" font-family="Georgia, DejaVu Serif, serif" font-size="49" fill="#FCF6F8">TL</text>
+    <path d="M60 48H1140" stroke="#B88091" stroke-opacity=".34"/>
+    <text x="62" y="79" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" letter-spacing="4" fill="#E6C9D2">FINANCE  /  DATA SCIENCE  /  TECHNOLOGY</text>
+    <text x="58" y="158" font-family="Georgia, DejaVu Serif, serif" font-size="66" fill="#FCF6F8">Tatyana Lanceva</text>
+    <rect x="62" y="181" width="102" height="3" fill="#B88091" rx="1.5"/>
+    <text x="62" y="221" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" fill="#E6C9D2">Fixed Income &amp; Investment Research</text>
+    <text x="62" y="261" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#FCF6F8">Financial Analytics &amp; Business Automation</text>
+    <path d="M60 298H1140" stroke="#B88091" stroke-opacity=".34"/>
+    <text x="62" y="329" font-family="Arial, DejaVu Sans, sans-serif" font-size="13" letter-spacing="3" fill="#E6C9D2">OPEN TO RESEARCH &amp; COLLABORATION</text>
+  </g>
+</svg>
